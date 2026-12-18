@@ -14,7 +14,7 @@ export function getSquareServiceUrl(serviceId: string): string {
 export const SQUARE_SERVICE = {
   facial: "2OEMVOESATGLX2YCAYLSFZ35", // Skin Studio Facial
   facialConsult: "EIYI3F272TJCWA4SABLZQZZ4", // Facial Consult
-  microFusion: "G2ANYYRL6Q55CSOBKLIIKGCQ", // MicroFusion
+  microFusion: "G2ANYYRL6Q55CSOBKLIIKGCQ", // Green Sea Peel (formerly MicroFusion)
   photoFacial: "TLD4HORUHWYJ4RL7LCOMTVHC", // Photo Facial
   laserConsult: "VPP7DXS5FLVPHOGI7H2O5BVQ", // Laser hair removal consultation
   lashLift: "2GP53D3CICYXI4M5GYW3Q5GK", // Lash Lift (No Lash Stain)
