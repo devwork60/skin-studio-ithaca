@@ -4,7 +4,7 @@ import { SITE_URL } from "@/constant/site";
 export const metadata: Metadata = {
   title: "Our Treatments | Skin Studio Ithaca",
   description:
-    "Custom facials, micro-infusion, BBL photofacials, laser hair removal and lash services in Ithaca, NY — every treatment tailored to your unique skin goals.",
+    "Custom facials, Deep Sea Green Peel, BBL photofacials, laser hair removal and lash services in Ithaca, NY — every treatment tailored to your unique skin goals.",
   alternates: { canonical: `${SITE_URL}/services` },
 };
 

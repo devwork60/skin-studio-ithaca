@@ -18,6 +18,11 @@ const nextConfig: NextConfig = {
         destination: "/services/photo-facial",
         permanent: true,
       },
+      {
+        source: "/services/micro-infusion-facial",
+        destination: "/services/deep-sea-green-peel",
+        permanent: true,
+      },
     ];
   },
   async headers() {

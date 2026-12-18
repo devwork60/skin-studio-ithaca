@@ -22,7 +22,7 @@ const ServicePageTemplate = ({ data }: { data: ServicePageData }) => (
       description={data.hero.description}
     />
     <ServiceDetailSection detail={data.detail} />
-    <ServiceResultsSection items={data.results} />
+    {data.results.length > 0 && <ServiceResultsSection items={data.results} />}
     {data.offerings && <ServiceOfferingsSection offerings={data.offerings} />}
     <TestimonialsSection showCTAs={false} />
     <BookingCtaSection />

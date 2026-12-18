@@ -20,7 +20,7 @@ export const NAV_LINKS: NavItem[] = [
     href: "/services",
     children: [
       { label: "Facial Treatments", href: "/services/facial-treatments" },
-      { label: "Micro-Infusion Facial", href: "/services/micro-infusion-facial" },
+      { label: "Deep Sea Green Peel", href: "/services/deep-sea-green-peel" },
       { label: "Photo Facial", href: "/services/photo-facial" },
       { label: "Lash Services", href: "/services/lash-services" },
       { label: "Laser Hair Removal", href: "/services/laser-hair-removal" },

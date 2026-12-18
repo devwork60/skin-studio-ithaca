@@ -1,4 +1,4 @@
-import { SQUARE_URL } from "@/constant/squareServices";
+import { SQUARE_ALL_SERVICES_URL, SQUARE_URL } from "@/constant/squareServices";
 
 export const SERVICES_EYEBROW = "Our Treatments";
 
@@ -45,14 +45,14 @@ export const SERVICES: Service[] = [
   },
   {
     number: "02",
-    eyebrow: "Targeted Skin Renewal",
-    title: "Micro-Infusion Facial",
+    eyebrow: "Korean Skin-Style Peel",
+    title: "Deep Sea Green Peel",
     description:
-      "A proven way to boost collagen production, tighten skin, reduce fine lines, minimize pores, and resurface skin for a radiant, youthful complexion.",
-    tags: ["Collagen Boost", "Fine Lines", "Pore Refining"],
-    image: "/assets/services/rejuvenation-procedur.webp",
-    alt: "Micro-infusion facial treatment on a relaxed client",
-    bookUrl: SQUARE_URL.microFusion,
+      "A Korean skin-style peel designed to refresh the look and feel of your complexion, targeting the appearance of acne scarring, hyperpigmentation, uneven skin tone, and fine lines.",
+    tags: ["Acne Scarring", "Hyperpigmentation", "Fine Lines"],
+    image: "/assets/services/deep-green-peel.webp",
+    alt: "Deep Sea Green Peel applied to a client's cheek",
+    bookUrl: SQUARE_ALL_SERVICES_URL,
   },
   {
     number: "03",

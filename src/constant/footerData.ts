@@ -10,8 +10,8 @@ export interface FooterLink {
 }
 
 export const FOOTER_SOCIAL = [
-  { label: "Facebook", href: "https://facebook.com" },
-  { label: "Instagram", href: "https://instagram.com" },
+  { label: "Facebook", href: "https://www.facebook.com/SkinStudioIthaca/" },
+  { label: "Instagram", href: "https://www.instagram.com/skinstudioithacany/" },
 ] as const;
 
 export const FOOTER_NAV_LINKS: FooterLink[] = [
@@ -24,7 +24,7 @@ export const FOOTER_NAV_LINKS: FooterLink[] = [
 
 export const FOOTER_TREATMENT_LINKS: FooterLink[] = [
   { label: "Facial Treatments", href: "/services/facial-treatments" },
-  { label: "Micro-Infusion Facial", href: "/services/micro-infusion-facial" },
+  { label: "Deep Sea Green Peel", href: "/services/deep-sea-green-peel" },
   { label: "Photo Facial / BBL", href: "/services/photo-facial" },
   { label: "Laser Hair Removal", href: "/services/laser-hair-removal" },
   { label: "Lash Services", href: "/services/lash-services" },

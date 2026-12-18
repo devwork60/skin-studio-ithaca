@@ -22,12 +22,12 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   title: "Skin Studio Ithaca | Luxury Medical Spa & Skincare Clinic",
   description:
-    "Serious skincare. Serious results. Skin Studio Ithaca is a premium medi spa offering advanced facial treatments, laser hair removal, micro-infusion facials, and more in Ithaca, New York.",
+    "Serious skincare. Serious results. Skin Studio Ithaca is a premium medi spa offering advanced facial treatments, laser hair removal, the Deep Sea Green Peel, and more in Ithaca, New York.",
   keywords: [
     "med spa Ithaca",
     "facial treatments Ithaca NY",
     "laser hair removal",
-    "micro-infusion facial",
+    "Deep Sea Green Peel",
     "skincare clinic",
     "medical spa",
     "Skin Studio Ithaca",

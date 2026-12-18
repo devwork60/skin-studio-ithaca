@@ -1,4 +1,4 @@
-import { SQUARE_URL } from "@/constant/squareServices";
+import { SQUARE_ALL_SERVICES_URL, SQUARE_URL } from "@/constant/squareServices";
 
 export const SERVICES_PAGE_HERO = {
   image: {
@@ -40,14 +40,14 @@ export const SERVICES_PAGE_LIST: ServiceListItem[] = [
   },
   {
     number: "02",
-    title: "Micro-Infusion Facial",
+    title: "Deep Sea Green Peel",
     description:
-      "More than just a passing trend, Micro-Infusion Facial is a proven way to boost your collagen production, tighten skin, reduce fine lines, reduce large pores and resurface skin.",
-    tags: ["Collagen Boost", "Fine Lines", "Pore Refining", "Skin Resurfacing"],
-    image: "/assets/services/rejuvenation-procedur.webp",
-    alt: "Micro-Infusion Facial before and after results",
-    href: "/services/micro-infusion-facial",
-    bookUrl: SQUARE_URL.microFusion,
+      "A Korean skin-style peel designed to refresh the look and feel of your complexion. Targets the appearance of acne scarring, hyperpigmentation, uneven skin tone, and fine lines.",
+    tags: ["Acne Scarring", "Hyperpigmentation", "Uneven Tone", "Fine Lines"],
+    image: "/assets/services/deep-green-peel.webp",
+    alt: "Deep Sea Green Peel applied to a client's cheek",
+    href: "/services/deep-sea-green-peel",
+    bookUrl: SQUARE_ALL_SERVICES_URL,
   },
   {
     number: "03",

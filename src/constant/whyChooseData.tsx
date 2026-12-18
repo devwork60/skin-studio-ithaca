@@ -55,8 +55,8 @@ export const WHY_CHOOSE_IMAGES = [
     imageClassName: "object-cover object-top",
   },
   {
-    src: "/assets/services/rejuvenation-procedur.webp",
-    alt: "Micro-infusion facial treatment on a relaxed client",
+    src: "/assets/services/deep-green-peel.webp",
+    alt: "Deep Sea Green Peel applied to a client's cheek",
     className: "col-span-2",
     imageClassName: "object-cover",
   },
